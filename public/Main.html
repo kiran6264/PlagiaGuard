@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Main Dashboard</title>
+  <link rel="stylesheet" href="main.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="main-header">
+    <div class="logo"><img src="logo.png" alt="Logo" /></div>
+    <h1 class="title"><span id="title-name"></span></h1>
+    <button id="logoutBtn">🚪 Logout</button>
+  </header>
+
+  <!-- Layout -->
+  <div class="main-layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>📊 Dashboard</h2>
+      <ul class="nav-links">
+        <li data-section="howToUse" class="active">📤 How to Use</li>
+        <li data-section="tools">🧰 Tools</li>
+        <li data-section="premium">💎 Premium Features</li>
+        <li data-section="educators">🎓 For Educators</li>
+        <li data-section="documents">📄 Documents</li>
+        <li data-section="profile">👤 My Profile</li>
+        <li data-section="help">❓ Help</li>
+      </ul>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="content-area">
+
+   
+  
+<section id="howToUse" class="section active">
+  <button class="upgrade">⚡ Upgrade to Premium</button>
+  
+  <div class="howto-container">
+    <div class="pair">
+      <img src="https://media.gcflearnfree.org/content/55e0780dbae0135431cfdcb9_12_17_2013/AvoidingPlagiarism_Tips.png" alt="Avoiding Plagiarism Tips" />
+      <div class="step">
+        <h3><span class="step-number">1.</span> Upload Document</h3>
+        <p>Begin by selecting the document you want to scan for plagiarism. You can upload files in multiple formats such as PDF, DOCX, or TXT. Simply drag and drop your file or use the upload button to choose it from your device. Make sure your document is complete and formatted correctly for the best scanning results.</p>
+      </div>
+    </div>
+
+    <div class="pair">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8Ua3EgVNAmr3ZwKYcZ-1BVVKTrrLY6l4NAQ&s" alt="Scan Document" />
+      <div class="step">
+        <h3><span class="step-number">2.</span> Scan & Analyze</h3>
+        <p>Once your document is uploaded, our advanced AI-powered algorithm will thoroughly scan the content for any potential plagiarism. The system compares your text against a vast database of sources, academic papers, websites, and publications, ensuring an accurate and comprehensive analysis.</p>
+      </div>
+    </div>
+
+    <div class="pair">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDbxD5uu5L3KbB4uWmw_8adtlNZcO7uLz9ybaCqrURbxHeeHPCwvca6GcuWJEbZpstE5g&usqp=CAU" alt="View Results" />
+      <div class="step">
+        <h3><span class="step-number">3.</span> View & Improve</h3>
+        <p>After the scan completes, you will receive a detailed plagiarism report highlighting any matching text along with its original sources. Use this insight to revise your document, properly cite references, or rephrase content. Our tool also offers suggestions and tips to help you improve originality and writing quality.</p>
+      </div>
+    </div>
+  </div>
+
+
+        <!-- Premium Features Box inside How To Use -->
+        <section class="premium-features">
+          <button class="upgrade">⚡ Upgrade to Premium</button>
+          <h3>✨ Try our Premium Features</h3>
+          <div class="premium-title">
+            <div class="feature-box">Advanced Scan</div>
+            <div class="feature-box">XL Document Support</div>
+            <div class="feature-box">AI Vocabulary Insights</div>
+            <div class="feature-box">Multi-language Detection</div>
+          </div>
+        </section>
+      </section>
+
+      <!-- Tools Section -->
+    <section id="tools" class="section">
+  <button class="upgrade">⚡ Upgrade to Premium</button>
+  <h2>🚀 Explore Our Writing Tools</h2>
+
+  <!-- Tool Cards -->
+  <div class="tool-cards" id="toolCards">
+    <div class="tool-card">
+      <h2>🧪 Plagiarism Detector</h2>
+      <p>The Plagiarism Detector helps you maintain originality by scanning your text against billions of web pages, academic journals, and publications. It highlights both exact and near-exact matches, making it easy to identify unintentional copying or missed citations. Whether you're a student submitting an assignment, a researcher preparing a paper, or a content creator publishing online, this tool ensures your work is authentic and properly attributed. It supports multiple languages and delivers detailed, easy-to-read reports. With advanced AI, it dives deep into the context—not just the keywords—to help uphold academic integrity and content credibility.</p>
+      <button onclick="showTool('plagiarism')">Try Me</button>
+    </div>
+
+    <div class="tool-card">
+      <h2>🔁 Paraphraser</h2>
+      <p>The Paraphraser rewrites your content while preserving its original meaning and tone. Whether you're refining an essay, rewriting a blog post, or enhancing an email, this tool helps you express ideas in a fresh, unique way. It’s especially useful for avoiding repetitive language, improving sentence structure, and increasing clarity. You can choose from casual to formal styles depending on your audience. Powered by natural language processing, it ensures that the result sounds natural, human, and appropriate. It’s ideal for improving fluency, boosting originality, and polishing drafts for publication or submission.</p>
+      <button onclick="showTool('paraphraser')">Try Me</button>
+    </div>
+
+    <div class="tool-card">
+      <h2>🧹 Remover</h2>
+      <p>The Remover tool helps you clean up your writing by identifying and eliminating redundant, repetitive, or copied phrases. It’s great for improving clarity and ensuring that your content reads smoothly and professionally. Whether you're editing a research paper, cleaning up a blog draft, or improving a business report, this tool trims unnecessary text without losing meaning. It enhances readability, sharpens focus, and improves originality scores. It’s also helpful for writers who tend to overwrite or use filler. In just one click, your content becomes cleaner, more direct, and more impactful.
+
+</p>
+      <button onclick="showTool('remover')">Try Me</button>
+    </div>
+  </div>
+
+  <!-- Tool Interfaces -->
+  <div class="tool-interface-wrapper" id="toolInterfaceWrapper" style="display: none;">
+    <button class="back-button" onclick="goBack()">← Back</button>
+
+    <!-- Tool Interfaces -->
+    <div id="plagiarism" class="tool-interface">
+      <h2>🧪 Plagiarism Detector</h2>
+      <div class="inputs">
+        <textarea placeholder="Paste your text..."></textarea>
+        <input type="file" />
+        <select>
+          <option>English</option>
+          <option>French</option>
+          <option>German</option>
+        </select>
+        <button class="scan" onclick="runScan('🧪 Plagiarism Detector')">🔍 Scan</button>
+        <div class="output-box" id="output-plagiarism">Scan results will appear here...</div>
+      </div>
+    </div>
+
+    <div id="paraphraser" class="tool-interface">
+      <h2>🔁 Paraphraser</h2>
+      <div class="inputs">
+        <textarea placeholder="Paste your text..."></textarea>
+        <input type="file" />
+        <select>
+          <option>English</option>
+          <option>French</option>
+          <option>German</option>
+        </select>
+        <button class="scan" onclick="runScan('🔁 Paraphraser')">🔁 Paraphrase</button>
+        <div class="output-box" id="output-paraphraser">Paraphrased text will appear here...</div>
+      </div>
+    </div>
+
+    <div id="remover" class="tool-interface">
+      <h2>🧹 Remover</h2>
+      <div class="inputs">
+        <textarea placeholder="Paste your text..."></textarea>
+        <input type="file" />
+        <select>
+          <option>English</option>
+          <option>French</option>
+          <option>German</option>
+        </select>
+        <button class="scan" onclick="runScan('🧹 Remover')">🧹 Remove</button>
+        <div class="output-box" id="output-remover">Cleaned text will appear here...</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <!-- Premium Features Section -->
+      <section id="premium" class="section">
+        <div class="top-bar">
+          <h1 font="">Premium Features</h1>
+          <button class="upgrade">⚡ Upgrade to Premium</button>
+        </div>
+        <section class="features-wrapper">
+          <div class="features-scroll">
+            <button class="feature-box active" data-info="Enjoy unrestricted access to our plagiarism checker with unlimited document scans. Analyze everything from short essays to full-length dissertations without worrying about quotas. Compatible with multiple file types such as PDF, DOCX, TXT, and more. Batch upload lets you scan multiple documents at once for maximum efficiency. Powered by advanced detection algorithms that ensure fast and accurate originality checks. Detailed reports clearly highlight matched content, cite sources, and are saved in your history for future reference. Use it seamlessly across desktop and mobile with no hidden fees—just true unlimited access.">Unlimited Scans</button>
+
+<button class="feature-box" data-info="Get VIP treatment with fast-track support via live chat, email, or phone. Our premium subscribers receive priority responses even during peak hours, reducing wait time dramatically. Dedicated support agents are trained to handle technical, billing, and feature setup queries with expertise. Enjoy 24/7 access to assistance, along with tailored troubleshooting guides and proactive alerts about service updates or issues. You’ll never feel stuck—personalized, efficient help is always available.">Priority Support</button>
+
+<button class="feature-box" data-info="Receive comprehensive, high-precision plagiarism reports. See exactly which parts of your content match external sources, complete with percentage scores, citation links, and visual highlights. Reports are available in PDF, DOCX, and online formats for flexible use. They include paraphrasing suggestions, citation help, and context for each match. Ideal for educators, students, and professionals who demand detailed insights. Easily download, store, or share reports, and access your full scan history at any time.">Detailed Reports</button>
+
+<button class="feature-box" data-info="Detect plagiarism across multiple languages with high accuracy. Our system supports English, Spanish, French, German, and many more. It uses language-specific algorithms to improve detection reliability. Reports and interfaces adapt to your chosen language for maximum accessibility. Perfect for global institutions and multilingual users. Enjoy accurate scans, localized support, and growing language coverage that makes international usage seamless.">Multi-Language Support</button>
+
+<button class="feature-box" data-info="Never lose track of your work again with complete scan history access. View, sort, and search all previous scans by title, date, or file type. Easily retrieve past reports to compare, reanalyze, or share. History is securely backed up to the cloud and accessible anytime. Ideal for audits, academic reviews, or personal reference. Enjoy peace of mind knowing all your scans are archived and organized in one place.">Document History</button>
+
+<button class="feature-box" data-info="Seamlessly integrate plagiarism detection into your own systems with our secure API. Designed for developers, institutions, and publishers, the API supports real-time checks, bulk processing, and flexible input formats (text, files, or URLs). Get fast, reliable JSON responses with detailed match data. Manage API keys, usage, and access through a dedicated dashboard. Full developer documentation and technical support included.">API Access</button>
+
+<button class="feature-box" data-info="Upload multiple files simultaneously with our bulk upload feature. Save time by scanning batches of documents in one go. Supports various file formats and provides real-time processing status for each file. Automatically generates detailed reports for each document and offers options to download all results at once. Ideal for large teams, educators, and researchers who need efficiency at scale.">Bulk Uploads</button>
+
+<button class="feature-box" data-info="Take control of how your scans work with customizable settings. Adjust sensitivity levels, choose specific databases to search, set report preferences, and receive scan completion notifications. Perfect for tailoring the plagiarism checker to fit your workflow. Premium users can also manage team roles, configure auto-save options, and set custom rules for repeated use cases.">Customization</button>
+
+<button class="feature-box" data-info="Detect reworded content that traditional plagiarism checkers might miss. Our AI-powered algorithm identifies paraphrased sentences, altered word order, and disguised copying. Suspicious segments are highlighted with confidence levels and improvement suggestions. Ideal for educators and writers aiming to ensure content authenticity and integrity. Includes support for multiple languages and integrates into your reports.">Paraphrase Detection</button>
+
+<button class="feature-box" data-info="Improve your writing instantly with AI-powered vocabulary suggestions. Our system highlights overused or weak words and offers synonyms to enhance clarity, tone, and engagement. Tailor suggestions based on formality and writing style. Works alongside plagiarism and paraphrasing features to elevate overall writing quality. Designed for students, professionals, and content creators alike.">Vocabulary Enhancement</button>
+
+<button class="feature-box" data-info="Upload and scan full documents without needing to copy and paste text. Supports formats such as PDF, Word (DOCX), TXT, and more. Automatically extracts text content while preserving formatting for accurate analysis. Just drag and drop your file, and our system takes care of the rest. Ideal for users who want fast, convenient, and secure scanning of original files.">File Uploads</button>
+
+              <button class="feature-box" data-info="Scan papers, essays, and reports with comprehensive AI-powered checks. Identifies exact and near-exact matches to existing content. Supports citations and bibliography verification. Provides feedback on originality and content quality. Ideal for academic institutions and publishers. Offers customizable scan depth and scope. Generates detailed plagiarism and similarity reports. Integrates with educational platforms and LMS. Provides instructor tools for grading and feedback. Helps maintain academic integrity standards.">Academic Paper Scanning</button>
+          </div>
+        <div class="premium-info-display" id="premiumInfo"></div>
+        </section>
+      </section>
+
+      <!-- For Educators Section -->
+     <section id="educators" class="section">
+  <button class="upgrade">⚡ Upgrade to Premium</button>
+  
+  <h2>🎓 For Educators</h2>
+  
+  <p>
+    Simplify classroom management and empower your teaching with tools designed to streamline student tracking, reporting, and communication. Manage accounts, monitor progress, and generate insightful reports — all from a single dashboard.
+  </p>
+  
+  <p>
+    Whether you want to improve student engagement, identify challenges early, or automate administrative tasks, our premium educator features help you focus on what really matters: student success.
+  </p>
+  
+  <a href="#" id="learnMore">Learn More →</a>
+  
+  <div id="educator-more" style="display: none;">
+    <h3>Key Features:</h3>
+    <ul>
+      <li>👥 Create & manage class groups effortlessly</li>
+      <li>🔍 Track student plagiarism trends to maintain integrity</li>
+      <li>📊 Real-time student reporting for instant insights</li>
+      <li>📈 Classroom usage analytics for data-driven decisions</li>
+      <li>⚙️ Set scan limits per user for fair usage</li>
+      <li>👨‍🎓 Bulk student onboarding for quick setup</li>
+      <li>📋 Private educator dashboard with personalized views</li>
+      <li>🛡️ Custom plagiarism policies tailored to your needs</li>
+      <li>💬 Student feedback integration to enhance learning</li>
+      <li>📁 Admin exportable reports for easy sharing</li>
+    </ul>
+    
+    
+    
+    
+  </div>
+</section>
+
+
+      <!-- Documents Section -->
+      <section id="documents" class="section">
+  <h2>📄 Documents</h2>
+  <div class="doc-container">
+    <div class="doc-box">
+      <h3>📁 Recent Reports</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>S.No</th>
+            <th>Document</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>report1.pdf</td>
+            <td>
+              <button>View</button>
+              <button>Delete</button>
+            </td>
+          </tr>
+          <!-- Add more rows as needed -->
+        </tbody>
+      </table>
+    </div>
+    <div class="doc-box">
+      <h3>💾 Saved Documents</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>S.No</th>
+            <th>Document</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>draft1.docx</td>
+            <td>
+              <button>View</button>
+              <button>Delete</button>
+            </td>
+          </tr>
+          <!-- Add more rows as needed -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="profile" class="section">
+  <div id="profileView" class="form-section" style="display: block;">
+    <h3>My Profile</h3>
+    <div class="profile-info">
+      <p><strong>Name:</strong> <span id="name">Student Name</span></p>
+      <p><strong>Email:</strong> <span id="email">student@example.com</span></p>
+      <p><strong>Role:</strong> <span id="role">role</span></p>
+      <p><strong>Administration:</strong> <span id="administration">Administration:</span></p>
+      <p><strong>Last Login:</strong> <span id="last-login">May 17, 2025</span></p>
+    </div>
+
+    <div class="profile-actions">
+  <button id="editProfileBtn">Edit Profile</button>
+  <button id="changePasswordBtn">Change Password</button>
+</div>
+
+<!-- Edit Profile Section -->
+<div id="editProfile" class="form-section" style="display: none;">
+  <h3>Edit Profile</h3>
+  <form id="editProfileForm">
+    <input type="text" id="editProfileName" placeholder="Name" required />
+    <input type="email" id="editProfileEmail" placeholder="Email" required />
+    <button type="submit">Save Changes</button>
+    <button type="button" id="cancelEditProfileBtn">Cancel</button>
+  </form>
+</div>
+
+<!-- Change Password Section -->
+<div id="changePassword" class="form-section" style="display: none;">
+  <h3>Change Password</h3>
+  <form id="changePasswordForm">
+    <input type="password" id="currentPassword" placeholder="Current Password" required />
+    <input type="password" id="newPassword" placeholder="New Password" required />
+    <input type="password" id="confirmPassword" placeholder="Confirm New Password" required />
+    <button type="submit">Change Password</button>
+    <button type="button" id="cancelChangePasswordBtn">Cancel</button>
+  </form>
+</div>
+
+  <!-- Profile Settings -->
+  <div class="profile-settings">
+    <label><input type="checkbox" /> Enable Notifications</label>
+    <label><input type="checkbox" /> Dark Mode</label>
+    <label>
+      Language:
+      <select>
+        <option>English</option>
+        <option>Hindi</option>
+        <option>French</option>
+      </select>
+    </label>
+  </div>
+</section>
+
+
+
+      <!-- Help Section -->
+       <section id="help" class="section">
+        <h2>Need Help❓</h2>
+        <form id="issueForm">
+          <input type="text" placeholder="Name" required/>
+          <input type="email" placeholder="Email" required/>
+          <textarea placeholder="Describe your issue..." required></textarea>
+          <button type="submit">Raise Issue</button>
+        </form>
+        <div id="successMessage" style="display:none; color: green; margin-top: 1rem;">
+  ✔️ Issue raised successfully!
+</div>
+<h1>Frequently Asked Questions with Answers</h1>
+        <div id="faq"> <details> <summary>How do I check if my content is plagiarized?</summary> <p>You can upload your text or document to our plagiarism checker, and it will scan the internet and databases to detect any copied content.</p> </details> <details> <summary>Is there a limit to how much content I can check?</summary> <p>Free users have a daily word limit, while premium users enjoy unlimited checks with faster processing.</p> </details> <details> <summary>How accurate is the plagiarism detection?</summary> <p>Our tool uses advanced algorithms and a large database to provide highly accurate results, highlighting exact matches and similar content.</p> </details> <details> <summary>Can I check content in multiple languages?</summary> <p>Yes, our plagiarism checker supports several languages, helping you verify content globally.</p> </details> </div>
+      </section>
+    </main>
+  </div>
+    <div class="modal show" id="upgradeModal">
+  <div class="modal-content">
+    <span class="close-modal">&times;</span>
+
+    <h2 class="modal-title">Choose Your Premium Plan</h2>
+    <p class="modal-subtitle">
+      Unlock all features with full access. Select the plan that works best for you:
+    </p>
+
+    <div class="plan-options">
+      <div class="plan-card selected" onclick="selectPlan('monthly')">
+        <h3>Monthly Plan <span class="badge">Most Flexible</span></h3>
+        <p class="price">$9.99 <span>/month</span></p>
+        <p class="note">Billed monthly. Cancel anytime.</p>
+      </div>
+
+      <div class="plan-card" onclick="selectPlan('yearly')">
+        <h3>Yearly Plan <span class="badge">Best Value</span></h3>
+        <p class="price">$99.99 <span>/year</span></p>
+        <p class="note">Save 20%. Equivalent to 2 months free.</p>
+      </div>
+    </div>
+
+    <ul class="plan-benefits">
+      <li>✅ Unlimited scans & detailed reports</li>
+      <li>✅ Priority support & paraphrase detection</li>
+      <li>✅ Bulk uploads, API access, and more</li>
+      <li>✅ Secure cloud history and customization</li>
+    </ul>
+
+    <button class="subscribe-btn" onclick="subscribe()">Subscribe Now</button>
+
+    <p class="help-text">
+      Have questions? <a href="#">Contact our support team</a>
+    </p>
+  </div>
+</div>
+
+
+
+</body>
+</html>

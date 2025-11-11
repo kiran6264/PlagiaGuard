@@ -1,0 +1,21 @@
+{
+  "name": "plagiaguard",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node -r suppress-experimental-warnings server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "firebase-admin": "^13.4.0",
+    "node-fetch": "^3.3.2",
+    "suppress-experimental-warnings": "^2.0.0"
+  }
+}

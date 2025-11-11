@@ -1,0 +1,289 @@
+/* ========= RESET & BASE ========= */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #004aad;
+  --accent: #f0c040;
+  --bg-light: #f9faff;
+  --text-dark: #333;
+  --text-light: #666;
+  --radius: 14px;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  --transition: 0.3s ease;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ========= HEADER ========= */
+header {
+  background: var(--primary);
+  padding: 1rem 2rem;
+  color: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color var(--transition);
+}
+
+nav ul li a:hover {
+  color: var(--accent);
+}
+
+/* ========= CTA BUTTON ========= */
+.cta-button {
+  background: var(--accent);
+  color: var(--primary);
+  padding: 0.5rem 1.2rem;
+  border-radius: 50px;
+  font-weight: bold;
+  transition: all var(--transition);
+  border: none;
+  cursor: pointer;
+}
+
+.cta-button:hover {
+  background: #d1a831;
+  color: #fff;
+}
+
+/* ========= MAIN & SECTIONS ========= */
+main {
+  flex: 1;
+  padding: 2rem 1rem;
+  max-width: 100%;
+  height: calc(100vh - 70px); /* adjust for any fixed header height */
+  margin: 0 auto;
+}
+
+.section {
+  margin-bottom: 3rem;
+  background: #fff;
+  padding: 2.5rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: var(--primary);
+  position: relative;
+  padding-left: 2rem;
+}
+
+.section h2::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--accent);
+  font-size: 1.8rem;
+}
+
+.section p {
+  font-size: 1.1rem;
+  color: var(--text-light);
+  margin-bottom: 1.5rem;
+}
+
+.section img {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  margin: 1rem auto;
+  border-radius: var(--radius);
+}
+
+/* ========= GRID FEATURES ========= */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.feature-box {
+  background: var(--bg-light);
+  padding: 2rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: transform var(--transition), box-shadow var(--transition);
+  text-align: center;
+}
+
+.feature-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 24px rgba(0, 74, 173, 0.15);
+}
+
+.feature-box .icon {
+  font-size: 2.5rem;
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.feature-box h3 {
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+  font-size: 1.3rem;
+}
+
+.feature-box p {
+  font-size: 1rem;
+  color: var(--text-light);
+}
+
+/* ========= PRODUCT TIERS ========= */
+.product-tier {
+  border: 2px solid #d0d7e7;
+  border-radius: 16px;
+  padding: 2rem;
+  background: #fff;
+  box-shadow: var(--shadow);
+  transition: all var(--transition);
+}
+
+.product-tier:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(0, 74, 173, 0.15);
+}
+
+.product-tier h3 {
+  font-size: 1.5rem;
+  color: var(--primary);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.product-tier ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.product-tier ul li {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-bottom: 0.8rem;
+  font-size: 1rem;
+}
+
+.product-tier ul li::before {
+  content: "🔹";
+  position: absolute;
+  left: 0;
+}
+
+/* ========= CONTACT FORM ========= */
+form {
+  max-width: 600px;
+  margin: 2rem auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+form input[type="submit"] {
+  background: var(--primary);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  transition: background var(--transition);
+}
+
+form input[type="submit"]:hover {
+  background: #00308f;
+}
+
+/* ========= FOOTER ========= */
+.footer {
+  background: var(--primary);
+  color: white;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  margin-top: auto;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+/* ========= RESPONSIVE ========= */
+@media (max-width: 768px) {
+  .nav-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section h2 {
+    font-size: 1.6rem;
+  }
+
+  .feature-box .icon {
+    font-size: 2rem;
+  }
+
+  form {
+    padding: 1.5rem;
+  }
+}

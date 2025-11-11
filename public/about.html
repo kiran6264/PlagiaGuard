@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PlagiaGuard</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Your Custom CSS -->
+  <link rel="stylesheet" href="about.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container d-flex justify-content-between align-items-center p-3">
+      <img src="logo.png" alt="PlagiaGuard Logo" class="logo">
+      <nav>
+        <ul class="nav-links list-unstyled d-flex gap-3 mb-0">
+          <li><a href="#why">Why PlagiaGuard</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#resources">Resources</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#support">Support</a></li>
+          <li><a href="#sales">Contact Sales</a></li>
+          <li>
+            <!-- Login Button -->
+            
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#loginModal">
+  Login
+</button>
+
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+<main>
+
+  <!-- Why PlagiaGuard Section -->
+  <section id="why" class="section">
+    <h2>Why PlagiaGuard</h2>
+    <img src="https://www.duplichecker.com/newassets1/5.png" alt="Why PlagiaGuard" />
+    <p>PlagiaGuard combines advanced AI, a massive content database, and user-friendly tools to ensure that your work remains original, credible, and compliant.</p>
+
+    <ul>
+      <li>✔️ AI-powered plagiarism detection with semantic understanding</li>
+      <li>✔️ Real-time scanning across billions of web pages and documents</li>
+      <li>✔️ Detailed, color-coded similarity reports with source URLs</li>
+      <li>✔️ Detection of paraphrased or modified content</li>
+      <li>✔️ Cross-lingual plagiarism detection (detects translated copying)</li>
+      <li>✔️ Privacy-focused: your content is never stored or shared</li>
+      <li>✔️ GDPR, FERPA, and COPPA compliant for secure academic use</li>
+      <li>✔️ Citation checker to ensure proper referencing</li>
+      <li>✔️ Easy PDF exports and report sharing for collaborators</li>
+      <li>✔️ Seamless integration with Google Docs, MS Word, and LMSs</li>
+    </ul>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="section">
+    <h2>Our Products</h2>
+    <p>Our product lineup is designed to meet the needs of students, professionals, educators, and enterprises of all sizes.</p>
+
+    <!-- Basic -->
+    <div class="product-tier">
+      <h3>📘 PlagiaGuard Basic</h3>
+      <p>Perfect for students, bloggers, and casual writers looking for essential protection.</p>
+      <ul>
+        <li>🔍 Single-document plagiarism checks</li>
+        <li>📄 Up to 10,000 words per scan</li>
+        <li>📊 Basic similarity reports with match highlights</li>
+        <li>📝 Citation recommendations (APA, MLA, Chicago)</li>
+        <li>📥 Downloadable plagiarism reports</li>
+        <li>🌐 Online content and academic source scanning</li>
+        <li>💡 Plagiarism education tips included</li>
+        <li>⚡ Fast scan turnaround (under 60 seconds)</li>
+        <li>🧾 Free trial available</li>
+        <li>🔒 Secure and private submissions</li>
+      </ul>
+    </div>
+
+    <!-- Pro -->
+    <div class="product-tier">
+      <h3>📗 PlagiaGuard Pro</h3>
+      <p>Advanced features for researchers, universities, and content creators who need more control.</p>
+      <ul>
+        <li>📂 Batch document uploads and processing</li>
+        <li>🤖 AI-generated content detection (ChatGPT, GPT-3, Claude, etc.)</li>
+        <li>🔎 Deep search through paywalled and academic databases</li>
+        <li>📊 In-depth analytics and source breakdown</li>
+        <li>🔄 Paraphrase and synonym detection</li>
+        <li>🎨 Custom report branding and watermarking</li>
+        <li>🛠️ Integration with MS Word, Google Docs, Canvas, and Moodle</li>
+        <li>📤 API for custom integration in apps and tools</li>
+        <li>🧪 Beta access to new AI tools and language models</li>
+        <li>🧾 Priority support and faster scan queues</li>
+      </ul>
+    </div>
+
+    <!-- Enterprise -->
+    <div class="product-tier">
+      <h3>🏢 PlagiaGuard Enterprise</h3>
+      <p>Tailored plagiarism and integrity solutions for educational institutions, publishers, and businesses.</p>
+      <ul>
+        <li>🏫 Multi-user and multi-campus support</li>
+        <li>🗂️ Role-based access and team dashboards</li>
+        <li>📊 Institution-wide analytics and usage stats</li>
+        <li>🛡️ Advanced content fingerprinting to prevent reuse</li>
+        <li>🔐 SSO, OAuth2, and LDAP integration</li>
+        <li>📈 Admin panel for monitoring and auditing</li>
+        <li>📡 On-premise or cloud deployment options</li>
+        <li>🧩 Custom plugin development and LMS connectors</li>
+        <li>📘 Dedicated training sessions and onboarding</li>
+        <li>👩‍💼 Dedicated account manager and 24/7 enterprise support</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Resources Section -->
+  <section id="resources" class="section">
+    <h2>Resources</h2>
+    <img src="https://www.ijsrp.org/knowledge-base/wp-content/uploads/2022/10/plagiarism.png" alt="Resources">
+    <p>Access our growing library of tools, knowledge, and support to help foster ethical writing and original thinking.</p>
+
+    <ul>
+      <li>📘 <a href="#">Understanding Plagiarism: A Comprehensive Guide</a></li>
+      <li>✍️ <a href="#">Best Practices for Academic and Research Writing</a></li>
+      <li>🎓 <a href="#">Citation Formats Explained (APA, MLA, Chicago)</a></li>
+      <li>🎥 <a href="#">Free Webinars on Academic Integrity & AI Tools</a></li>
+      <li>📥 <a href="#">Downloadable Plagiarism Checklists and Infographics</a></li>
+      <li>📄 <a href="#">Sample Reports with Feedback from Experts</a></li>
+      <li>💬 <a href="#">Blog: Ethics in the Age of Generative AI</a></li>
+      <li>📚 <a href="#">Educator’s Toolkit: Lesson Plans and Class Activities</a></li>
+      <li>🤝 <a href="#">Partner Portal for Institutions</a></li>
+      <li>🧑‍🏫 <a href="#">Plagiarism Case Studies from Academia</a></li>
+    </ul>
+  </section>
+
+
+
+<section id="features" class="section features-section">
+  <h2>Why Choose PlagiaGuard?</h2>
+  <div class="features-grid">
+
+    <div class="feature-box">
+      <div class="icon">📝</div>
+      <h3>Multiple File Formats</h3>
+      <p>Our product supports popular file formats including Microsoft Word, Spreadsheets, PDF, RTF, and plain text. Fully compatible with Windows.</p>
+    </div>
+
+    <div class="feature-box">
+      <div class="icon">⚡</div>
+      <h3>Supported 250+ Languages</h3>
+      <p>Break language barriers! Available in English, Spanish, French, German, Italian, Dutch, Portuguese and understands 250+ languages.</p>
+    </div>
+
+    <div class="feature-box">
+      <div class="icon">🌎</div>
+      <h3>Used in 120+ Countries</h3>
+      <p>Trusted worldwide—from USA/Canada, UK, Indonesia, Germany, India, Malaysia to Egypt and more.</p>
+    </div>
+
+    <div class="feature-box">
+      <div class="icon">🔍</div>
+      <h3>Online Plagiarism Deep Search</h3>
+      <p>Advanced deep search technology quickly checks your documents against billions of web pages for accurate plagiarism detection.</p>
+    </div>
+
+    <div class="feature-box">
+      <div class="icon">📄</div>
+      <h3>Side By Side Difference</h3>
+      <p>Compare two documents side by side. Highlights original and duplicate content to spot similarities instantly.</p>
+    </div>
+
+    <div class="feature-box">
+      <div class="icon">📊</div>
+      <h3>Cross Comparison</h3>
+      <p>Bulk Search scans multiple class assignments at once, saving educators valuable time and effort.</p>
+    </div>
+
+  
+
+    <div class="feature-box">
+      <div class="icon">✒️</div>
+      <h3>Bibliography & Quotes Detection</h3>
+      <p>Exclude quotes and bibliography as per academic standards to fine-tune your plagiarism reports.</p>
+    </div>
+
+    <div class="feature-box">
+      <div class="icon">📑</div>
+      <h3>Comprehensive Reports</h3>
+      <p>Get color-highlighted reports with verifiable QR codes, showing matched content and similarity levels clearly.</p>
+    </div>
+
+  </div>
+<br><br>
+  <h3 class="use-cases-title">Endless Possibilities, Limitless Use Cases</h3>
+  <p class="use-cases-text">
+    Used by <strong>Students, Teachers, Writers & Journalists, Digital Marketers, and Award Committees</strong> alike, PlagiaGuard is your go-to plagiarism checker for all needs.
+  </p>
+</section>
+
+    <section id="support" class="section">
+      <h2>Support</h2>
+      <p>Our dedicated support team is here to assist you:</p>
+      <ul>
+        <li><strong>Email:</strong> support@plagiaguard.com</li>
+        <li><strong>Phone:</strong> +1-800-123-4567</li>
+        <li><strong>Live Chat:</strong> Available 24/7 on our website</li>
+      </ul>
+    </section>
+
+    <section id="sales" class="section">
+      <h2>Contact Sales</h2>
+      <p>Interested in our services? Reach out to our sales team for personalized solutions:</p>
+      <form action="mailto:sales@plagiaguard.com" method="post" enctype="text/plain">
+        <label for="name">Name:</label><br/>
+        <input type="text" id="name" name="name" required><br/>
+        <label for="email">Email:</label><br/>
+        <input type="email" id="email" name="email" required><br/>
+        <label for="message">Message:</label><br/>
+        <textarea id="message" name="message" rows="5" required></textarea><br/>
+        <input type="submit" value="Submit">
+      </form>
+    </section>
+  </main>
+
+
+ <!-- Login Modal -->
+<div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="loginModalLabel">Sign In</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form id="loginForm" novalidate>
+          <div class="mb-3">
+            <input type="email" id="loginEmail" class="form-control" placeholder="Email" required />
+          </div>
+          <div class="mb-3">
+            <input type="password" id="loginPassword" class="form-control" placeholder="Password" required />
+          </div>
+          <button type="submit" class="btn btn-primary w-100">Continue</button>
+        </form>
+        <div class="text-center my-3">or</div>
+        <div class="d-grid gap-2">
+          <button onclick="location.href='/auth/google'" class="btn btn-outline-danger">
+            <img src="https://img.icons8.com/color/24/000000/google-logo.png" alt="Google Logo" />
+            Sign in with Google
+          </button>
+          <button onclick="location.href='/auth/facebook'" class="btn btn-outline-primary">
+            <img src="https://img.icons8.com/color/24/000000/facebook.png" alt="Facebook Logo" />
+            Sign in with Facebook
+          </button>
+          <button onclick="location.href='/auth/apple'" class="btn btn-outline-dark">
+            <img src="https://img.icons8.com/ios-filled/24/000000/mac-os.png" alt="Apple Logo" />
+            Sign in with Apple
+          </button>
+        </div>
+        <div class="mt-3 text-center">
+          Don't have an account? 
+          <a href="#" data-bs-toggle="modal" data-bs-target="#signupModal" data-bs-dismiss="modal">Sign Up</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Signup Modal -->
+<div class="modal fade" id="signupModal" tabindex="-1" aria-labelledby="signupModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="signupModalLabel">Sign Up</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form id="signupForm" novalidate>
+          <div class="mb-3">
+            <label for="signupUsername">Name of the Person:</label>
+            <input type="text" id="signupUsername" class="form-control" placeholder="Username" required />
+          </div>
+          <div class="mb-3">
+            <label for="signupEmail">Email:</label>
+            <input type="email" id="signupEmail" class="form-control" placeholder="Email" required />
+          </div>
+          <div class="mb-3">
+            <label for="signupPassword">Password:</label>
+            <input type="password" id="signupPassword" class="form-control" placeholder="Password" required />
+          </div>
+          <div class="mb-3">
+            <label for="role">Role:</label>
+            <select id="role" class="form-select" required>
+              <option value="" disabled selected>Select your role</option>
+              <option value="student">Student</option>
+              <option value="institution">Institution</option>
+              <option value="company">Company</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label for="adminName">Name of the Administration:</label>
+            <input type="text" id="adminName" class="form-control" placeholder="Institution/Company/College Name" />
+          </div>
+          <button type="submit" class="btn btn-primary w-100">Sign Up</button>
+        </form>
+        <div class="text-center my-3">or</div>
+        <div class="d-grid gap-2">
+          <button onclick="location.href='/auth/google'" class="btn btn-outline-danger">
+            <img src="https://img.icons8.com/color/24/000000/google-logo.png" alt="Google Logo" />
+            Sign up with Google
+          </button>
+          <button onclick="location.href='/auth/facebook'" class="btn btn-outline-primary">
+            <img src="https://img.icons8.com/color/24/000000/facebook.png" alt="Facebook Logo" />
+            Sign up with Facebook
+          </button>
+          <button onclick="location.href='/auth/apple'" class="btn btn-outline-dark">
+            <img src="https://img.icons8.com/ios-filled/24/000000/mac-os.png" alt="Apple Logo" />
+            Sign up with Apple
+          </button>
+        </div>
+        <div class="mt-3 text-center">
+          Already have an account? 
+          <a href="#" data-bs-toggle="modal" data-bs-target="#loginModal" data-bs-dismiss="modal">Login</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <footer class="text-center py-4">
+    <p>&copy; 2025 PlagiaGuard. All rights reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Your Custom JS -->
+  <script type="module" src="about.js"></script>
+
+</body>
+</html>
